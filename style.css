@@ -3,7 +3,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
-    background-color: #222;
+    background-color: #111;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -14,9 +14,24 @@ body {
     text-align: center;
     padding: 200px;
     border-radius: 12px;
-    background-color: yellow;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-    transition: background-color 0.3s ease;
+    background-color: #222;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    transition: all 0.5s ease;
+}
+
+.container.on {
+    background-color: #ffe066;
+    box-shadow: 0 0 60px rgba(255, 224, 102, 0.9);
+}
+
+.container.off {
+    background-color: #222;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 60px whitesmoke;
 }
 
 #status {
@@ -31,22 +46,33 @@ body {
     transition: transform 0.3s ease;
 }
 
+.lightBulb.on {
+    width: 180;
+    filter: drop-shadow(0 0 25px yellow) drop-shadow(0 0 50px orange);
+    transform: scale(1.1);
+}
+
 .lightBulb:hover {
     transform: scale(1.1);
 }
 
 button {
-    margin-top: 20px;
-    padding: 10px 20px;
-    font-size: 16px;
+    margin-top: 30px;
+    padding: 15px 30px;
+    font-size: 18px;
     border: none;
     border-radius: 8px;
-    background-color: #333;
+    background: linear-gradient(135deg, #333, #555);
     color: white;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 button:hover {
-    background-color: #555;
+    background: linear-gradient(135deg, #555, #777);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
 }

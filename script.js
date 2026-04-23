@@ -6,7 +6,7 @@ const statusUpdate = document.getElementById("status");
 let isOn = false;
 
 const toggle = () => {
-  if (isOn) {
+  if (!isOn) {
     bulb.src = "./images/on.jpg";
     room.style.backgroundColor = "yellow";
     statusUpdate.innerHTML = "Light On";
